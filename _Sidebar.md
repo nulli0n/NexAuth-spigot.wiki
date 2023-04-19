@@ -5,5 +5,5 @@
 <li>🔌 <a href="https://github.com/nulli0n/NexAuth-spigot/wiki/Getting-Started">Getting Started</a></li>
 <li>🖇 <a href="https://github.com/nulli0n/NexAuth-spigot/wiki/Compatibility">Compatibility</a></li>
 <li>⌨ <a href="https://github.com/nulli0n/NexAuth-spigot/wiki/Commands">Commands</a></li>
-<li>⛔ <a href="https://github.com/nulli0n/NexAUth-spigot/wiki/Permissions">Permissions</a></li>
+<li>⛔ <a href="https://github.com/nulli0n/NexAuth-spigot/wiki/Permissions">Permissions</a></li>
 </ul>
